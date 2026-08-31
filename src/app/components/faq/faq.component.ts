@@ -42,7 +42,7 @@ export class FaqComponent implements OnInit {
     🍤 Petiscos e drinks<br><br>
     Disponíveis durante o happy hour (de terça a domingo, das 15h às 20h)<br>
     Porções variadas, drinks autorais, cervejas geladas, sucos e sobremesas selecionadas com preço especial<br><br>
-    Veja mais no <a href="https://www.deliway.com.br/restaurante-manati-delivery-brasilia-df" target="_blank">nosso cardápio digital</a>.
+    Veja mais no <a href="https://www.cardapioeazy.com.br/menu/manati" target="_blank">nosso cardápio digital</a>.
   `,
     },
     {
@@ -102,7 +102,7 @@ export class FaqComponent implements OnInit {
     🍨 Sobremesas selecionadas com preço especial<br><br>
     Tudo isso em um ambiente ao ar livre, com música, brinquedoteca para as crianças e atendimento acolhedor. Perfeito para quem quer curtir o fim do dia com estilo.<br><br>
     Chame no WhatsApp e pergunte sobre as promoções do dia.</br></br>
-    Consulte nosso cardápio: <a href="https://www.deliway.com.br/restaurante-manati-delivery-brasilia-df" target="_blank">Clique aqui</a>.
+    Consulte nosso cardápio: <a href="https://www.cardapioeazy.com.br/menu/manati" target="_blank">Clique aqui</a>.
   `,
     },
   ];
